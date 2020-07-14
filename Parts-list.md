@@ -1,4 +1,3 @@
-# Parts list
 The parts required to assemble the are listed below.
 ## Electronics
 |Part|Description|Quantity|
