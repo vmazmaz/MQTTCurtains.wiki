@@ -7,7 +7,8 @@ The parts required to assemble the are listed below.
 |Nema17|Stepper motor|1|
 |12V Power Supply|3A (36W) or above|1| 
 |100uF capacitor |100uF/35V|1|
-|Limit stop switch|20x11mm micro switch|1|
+|PCB breadboard|70x50mm or larger|1|
+|_(optional)_ Limit stop switch|20x11mm micro switch|1|
 
 ## Screws and nuts
 |Part|Quantity|
@@ -15,7 +16,7 @@ The parts required to assemble the are listed below.
 |M3x8mm|4|
 |M4x8mm|8|
 |M4x25mm|2|
-|M4x18mm (idler w/ flanged bearing) or M5x18mm (idler w/ pulley)|1|
+|M4x16mm (idler w/ flanged bearing) or M5x18mm (idler w/ pulley)|1|
 |M4 T-nuts|6|
 |M4 Nuts (preferably self locking to resist potential vibrations|4|
 
@@ -42,7 +43,7 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 |EB1|Bearing bushing for flanged bearings|1|
 |F1|Ceiling bracket|2|
 |F2|Wall bracket|2|
-|G|*(optional)* Limit stop switch bracket|1|
+|G|_(optional)_ Limit stop switch bracket|1|
 |H1|Upper motor case|1|
 |H2|Lower motor case|1|
 ## Cost
