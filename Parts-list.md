@@ -23,7 +23,7 @@ The parts required to assemble the are listed below.
 |M4x25mm|2|
 |M4x16mm (idler w/ flanged bearing) or M5x18mm (idler w/ pulley)|1|
 |M4 T-nuts|6|
-|M4 Nuts (preferably self locking to resist potential vibrations|4|
+|M4 Nuts (preferably self locking to resist potential vibrations)|4|
 
 Note that I personally used DIN7895 screws as it was the only type available at my hardware store but you should be able to use socket screws as their head is smaller than the DIN7895. 
 ## Hardware
@@ -43,8 +43,8 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 |B2|Slider hook for dual action|2|
 |C|Belt fastener|1|
 |D|Glider hooks|5-10/m|
-|EA|Idler bracket with idler pulley|1|
-|EB|Idler bracket with flanged bearings|1|
+|EA|Idler bracket w/ idler pulley|1|
+|EB|Idler bracket w/ flanged bearings|1|
 |EB1|Bearing bushing for flanged bearings|1|
 |F1|Ceiling bracket|2|
 |F2|Wall bracket|2|
