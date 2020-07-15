@@ -5,7 +5,7 @@ The parts required to assemble the are listed below.
 |Wemos D1 mini|ESP8266 developpment board|1|
 |TMC2209 or A4988|Stepper motor driver. TMC2209 are significantly quieter (and run marginally cooler)|1|
 |Nema17|Stepper motor|1|
-|12V Power Supply|3A (36W) or more|1| 
+|12V Power Supply|3A (36W) or above|1| 
 |100uF capacitor |100uF/35V|1|
 |Limit stop switch|20x11mm micro switch|1|
 
@@ -15,11 +15,15 @@ The parts required to assemble the are listed below.
 |M3x8mm|4|
 |M4x8mm|8|
 |M4x25mm|2|
-|M4x18mm (idler w/ flanged bearing) or M5x18mm (idler w/ pulley)|
+|M4x18mm (idler w/ flanged bearing) or M5x18mm (idler w/ pulley)|1|
+|M4 T-nuts|6|
+|M4 Nuts (preferably self locking to resist potential vibrations|4|
+
+Note that I personally used DIN7895 screws as it was the only type available at my hardware store but you should be able to use hex screws as their head is smaller than the DIN7895. 
 ## Hardware
 |Part|Description|Quantity|
 |----|-----------|--------|
-|20x20 B-type slot 6 profile|Profile to desired length. Optional type 3N (one of the sides is closed) for better aesthetics.|1|
+|20x20 B-type slot 6 profile|Profile to desired length. Optional type 3N (one of the sides is closed) for better aesthetics, **only for the single action variant**.|1|
 |GT2 timing belt|6mm steel-core timing belt|1|
 |Idler pulley|20T no teeth (bore 5mm) or 2xMF137ZZ flanged bearings (allow for a closed idler bracket, more aesthetically pleasing)|1|
 |Timing pulley|20T|1|
@@ -28,14 +32,17 @@ The parts required to assemble the are listed below.
 |Part ID|Description|Quantity|
 |----|-----------|--------|
 |A|Motor bracket|1|
-|B|Slider|1|
+|B|Slider|1(single action) or 2 (dual action)|
+|B1|Slider hook for single action|1|
+|B2|Slider hook for dual action|2|
 |C|Belt fastener|1|
-|D|Slider hooks|10-20|
+|D|Glider hooks|5-10/m|
 |EA|Idler bracket with idler pulley|1|
 |EB|Idler bracket with flanged bearings|1|
 |EB1|Bearing bushing for flanged bearings|1|
-|F|Ceiling bracket|2|
-|G|Limit stop switch bracket|1|
+|F1|Ceiling bracket|2|
+|F2|Wall bracket|2|
+|G|*(optional)* Limit stop switch bracket|1|
 |H1|Upper motor case|1|
 |H2|Lower motor case|1|
 ## Cost
