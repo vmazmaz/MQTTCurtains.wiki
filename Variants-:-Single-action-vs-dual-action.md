@@ -1,4 +1,4 @@
-This project is declined in 2 variants that only differ by a few small 3D-printed pieces and screws
+This project is declined in 2 variants that only differ by a few small 3D-printed pieces and screws.
 
 # Single action curtain track
 In this variant, there is only one slider attached to the belt, meaning you can only move the curtains from one side to the other, like this:
