@@ -3,12 +3,14 @@ The parts required to assemble the are listed below.
 |Part|Description|Quantity|
 |----|-----------|--------|
 |Wemos D1 mini|ESP8266 development board|1|
-|TMC2209 or A4988|Stepper motor driver. TMC2209 are significantly quieter (and run marginally cooler)|1|
+|A4988 or TMC2209|Stepper motor driver. TMC2209 are significantly quieter (and run marginally cooler)|1|
 |Nema17|Stepper motor|1|
 |12V Power Supply|3A (36W) or above|1| 
 |100uF capacitor |100uF/35V|1|
 |PCB breadboard|70x50mm or larger|1|
 |Female PCB headers| 8 pins|4|
+|Eletrical wire|Electrical wire with a plug to connect the power supply to a wall socket|1|
+|_(optional)_ Wall switch|A double or triple wall switch for open/close/stop control with a shallow electrical box to mount on the wall|1|
 |_(optional)_ JST connectors|To have a clean connection from the power supply and motor to the PCB| 1 (2 pins), 1 (4pins)|  
 |_(optional)_ Limit stop switch|20x11mm micro switch|1|
 
@@ -26,8 +28,8 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 ## Hardware
 |Part|Description|Quantity|
 |----|-----------|--------|
-|20x20 B-type slot 6 profile|Profile to desired length. Optional type 3N (one of the sides is closed) for better aesthetics, **only for the single action variant**.|1|
-|GT2 timing belt|6mm steel-core timing belt|1|
+|20x20 B-type slot 6 profile|Profile to desired length. _Optional type 3N (one of the sides is closed) for better aesthetics, **only for the single action variant**_.|1|
+|GT2 timing belt|6mm steel-core timing belt|2x the length of your 20x20 profile + 20 cm|
 |Idler pulley|20T no teeth (bore 5mm) or 2xMF137ZZ flanged bearings (allow for a closed idler bracket, more aesthetically pleasing)|1|
 |Timing pulley|20T|1|
 
