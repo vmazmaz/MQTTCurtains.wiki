@@ -3,7 +3,7 @@ This project is declined in 2 variants that only differ by a few small 3D-printe
 # Single action curtain track
 In this variant, there is only one slider attached to the belt, meaning you can only move the curtains from one side to the other, like this:
 
-![Single action mechanism](https://i.imgur.com/z5gUDow.png)
+![Single action mechanism](https://user-images.githubusercontent.com/55983655/87531013-6416e100-c691-11ea-921b-03ea7e1e59ab.png)
 
 This is the design I went for as it was the only viable option in my case given the geometry of my windows. I have entirely tested this configuration and have it in use in my home.
 
