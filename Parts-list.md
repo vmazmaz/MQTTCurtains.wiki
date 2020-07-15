@@ -24,7 +24,7 @@ The parts required to assemble the are listed below.
 |M4 T-nuts|6|
 |M4 Nuts (preferably self locking to resist potential vibrations|4|
 
-Note that I personally used DIN7895 screws as it was the only type available at my hardware store but you should be able to use hex screws as their head is smaller than the DIN7895. 
+Note that I personally used DIN7895 screws as it was the only type available at my hardware store but you should be able to use socket screws as their head is smaller than the DIN7895. 
 ## Hardware
 |Part|Description|Quantity|
 |----|-----------|--------|
@@ -51,7 +51,7 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 |H1|Upper motor case|1|
 |H2|Lower motor case|1|
 
-All parts were printed in PETG. You could probably get away with PLA (which I used for prototyping) but I would not recommend it.
+All parts were printed in PETG. You could probably get away with PLA (which I used for prototyping and it seemed fine) but I would not recommend it.
 ## Cost
 All parts have been ordered from AliExpress except for the aluminium profile and stepper motors. The curtains themsleves is not included in the overall cost as this motorized curtain track aims at reusing exisitng curtains. In order to get an accurate estimate of the cost, it is important to distinguish parts that depend on the length of the curtain track you need from the ones that don't. Typically, the former category includes the aluminium profile and the timing belt.
 |Option|Fixed cost|Additional cost per meter|
