@@ -10,7 +10,7 @@ This is the design I went for as it was the only viable option in my case given 
 # Double action curtain track
 These variant uses two sliders and can therefore move curtains on either side of the window toward to center, like this:
 
-![Double action mechanism](https://i.imgur.com/cgzCii0.png)
+![Double action mechanism](https://user-images.githubusercontent.com/55983655/87530903-45184f00-c691-11ea-98bd-d9b8f4e83cce.png)
 
 Note that this is still using only one motor ! This setup will likely fit most configurations. I have partially tested this variant but have not performed full validation of the system in its entirety. However, the hardware differences with the single action variant are very limited (literally 3 more small 3D-printed parts and 4 screws and nuts) and the code is identical so I assume there should not be too many problems but use it at your own risk !
 
