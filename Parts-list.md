@@ -54,7 +54,7 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 
 All parts were printed in PETG. You could probably get away with PLA (which I used for prototyping and seemed fine) but I would not recommend it.
 ## Cost
-All parts have been ordered from AliExpress except for the aluminium profile and stepper motors. The curtains themsleves is not included in the overall cost as this motorized curtain track aims at reusing exisitng curtains. In order to get an accurate estimate of the cost, it is important to distinguish parts that depend on the length of the curtain track you need from the ones that don't. Typically, the former category includes the aluminium profile and the timing belt.
+All parts have been ordered from AliExpress except for the aluminium profile and stepper motors. The curtains themsleves is not included in the overall cost as this motorized curtain track aims at reusing exisitng curtains. In order to get an accurate estimate of the cost, it is important to distinguish parts that depend on the length of the curtain track you need from the ones that don't. Typically, the former category includes the aluminium profile and the timing belt. Shipping costs have been accounted for in the estimates below.
 |Option|Fixed cost|Additional cost per meter|
 |----|-----------|--------|
 |Using A4988|26€|8€|
