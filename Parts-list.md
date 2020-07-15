@@ -2,7 +2,7 @@ The parts required to assemble the are listed below.
 ## Electronics
 |Part|Description|Quantity|
 |----|-----------|--------|
-|Wemos D1 mini|ESP8266 developpment board|1|
+|Wemos D1 mini|ESP8266 development board|1|
 |TMC2209 or A4988|Stepper motor driver. TMC2209 are significantly quieter (and run marginally cooler)|1|
 |Nema17|Stepper motor|1|
 |12V Power Supply|3A (36W) or above|1| 
