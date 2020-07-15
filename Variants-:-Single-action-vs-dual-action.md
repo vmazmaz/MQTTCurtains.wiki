@@ -12,7 +12,7 @@ These variant uses two sliders and can therefore move curtains on either side of
 
 ![Double action mechanism](https://i.imgur.com/cgzCii0.png)
 
-Note that this is still using only one motor ! This setup will likely fit most configurations. I have partially tested this variant but have not performed full validation of the system in its entirety. However, the differences with the single action variant are limited and the code is identical so I assume there should not be too many problems but use it at your own risk !
+Note that this is still using only one motor ! This setup will likely fit most configurations. I have partially tested this variant but have not performed full validation of the system in its entirety. However, the hardware differences with the single action variant are very limited (literally 3 more small 3D-printed parts and 4 screws and nuts) and the code is identical so I assume there should not be too many problems but use it at your own risk !
 
 # Wall/Ceiling mounting brackets
 I designed this project under the constraint that it had to be ceiling-mounted. That means I spent some time designing the ceiling brackets but not so much time on the wall brackets as I'm not using them. I have however tested them but not mounted on the walls. So again, you can use these brackets but you might better off designing your own or using someone else's.
