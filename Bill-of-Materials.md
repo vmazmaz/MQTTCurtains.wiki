@@ -6,6 +6,7 @@ The parts required to assemble the are listed below.
 |A4988 or TMC2209|Stepper motor driver. TMC2209 are significantly quieter (and run marginally cooler)|1|
 |Nema17|Stepper motor|1|
 |12V Power Supply|2A (24W) or above. Some headroom keeps the heating of the power supply low|1| 
+|Buck converter|Step-down DC-DC 12V->3.3V converter|1|
 |100uF capacitor |100uF/35V|1|
 |PCB breadboard|70x50mm or larger|1|
 |Female PCB headers| 8 pins|4|
