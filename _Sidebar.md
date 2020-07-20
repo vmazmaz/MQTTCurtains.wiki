@@ -1,5 +1,5 @@
 - [Home]()
-- [Bill of materials]()
+- [Bill of Materials]()
 - Assembly
   - [Electronics]()
   - [Hardware]() 
