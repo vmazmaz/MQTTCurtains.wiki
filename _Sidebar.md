@@ -1,7 +1,7 @@
 ### Home
 ### Bill of materials
 ### Assembly
-- Electronics
-- Hardware
-- Software
+[Electronics]()
+[Hardware]()
+[Software]()
 ### First run & Calibration
