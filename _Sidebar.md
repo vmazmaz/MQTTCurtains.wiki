@@ -1,8 +1,12 @@
 **Home**
-**[Bill of materials]()**
+
+**Parts**
+*[Bill of materials]()
+
 **Assembly**
 * [Electronics]()
 * [Hardware]() 
 * [Software]()
 
-**[First run & Calibration]()**
+**Setup**
+* [First run & Calibration]()
