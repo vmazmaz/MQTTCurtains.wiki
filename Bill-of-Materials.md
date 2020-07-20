@@ -45,21 +45,22 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 |Part ID|Description|Quantity|
 |----|-----------|--------|
 |A|Motor bracket|1|
-|B|Slider. 100% infill recommended|1 (single action) or 2 (dual action)|
-|B1|Slider hook for single action (straight). 100% infill recommended|1|
-|B2|Slider hook for dual action (angled for overlap). 100% infill recommended|2|
+|B|*Slider|1 (single action) or 2 (dual action)|
+|B1|*Slider hook for single action (straight)|1|
+|B2|*Slider hook for dual action (angled for overlap)|2|
 |C1|Belt fastener|1|
 |C2|Belt clamp, dual action only|1|
-|D|Glider hooks. 100% infill recommended|5/meter|
+|D|*Glider hooks|5/meter|
 |EA|Idler bracket w/ idler pulley|1|
 |EB|Idler bracket w/ flanged bearings|1|
-|EB1|Bearing bushing for flanged bearings. 100% infill recommended|1|
-|F1|Ceiling bracket. 100% infill recommended|2|
-|F2|Wall bracket. 100% infill recommended|2|
+|EB1|*Bearing bushing for flanged bearings|1|
+|F1|*Ceiling bracket|2|
+|F2|*Wall bracket|2|
 |G1|Upper motor case|1|
 |G2|Lower motor case|1|
 |H|_(optional)_ Limit stop switch bracket|1|
 
+_*100% infill recommended_
 All parts have been printed in PETG. You could probably get away with PLA (which I used for prototyping and seemed fine) but I would not recommend it.
 ## Cost
 All parts have been ordered from AliExpress except for the aluminium profile and stepper motors. The curtains themsleves is not included in the overall cost as this motorized curtain track aims at reusing exisitng curtains. In order to get an accurate estimate of the cost, it is important to distinguish parts that depend on the length of the curtain track you need from the ones that don't. Typically, the former category includes the aluminium profile and the timing belt. Shipping costs have been accounted for in the estimates below.
