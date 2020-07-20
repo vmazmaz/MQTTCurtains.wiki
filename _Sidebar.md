@@ -1,7 +1,7 @@
 **Home**
 
 **Parts**
-*[Bill of materials]()
+* [Bill of materials]()
 
 **Assembly**
 * [Electronics]()
