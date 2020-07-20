@@ -10,8 +10,8 @@ First, fix the first angled slider hook (part #) with the slider (part #) using 
 
 Fix the belt fastener (part #) using 2 M4x20-25mm and nuts, and slide the assembly on the underside of the profile, with the hook pointing towards where the idler will be.
 
-Then, fix the first angled slider hook (part #) with the slider (part #) using 2 M4x14mm screws and nuts. With the two holes on the side facing the wall, the hook should point towards the other slider.
-Fix the belt clamp (part #) using 2 M4x20-25mm and nuts, and slide the assembly on the underside of the profile from the opposite end where you inserted the first idler, with the hook pointing towards the other idler.
+Then, fix the first angled slider hook (part #) with the slider (part #) using 2 M4x14mm screws and nuts. With the two holes on the side facing the wall, the hook should point towards the first slider.
+Fix the belt clamp (part #) using 2 M4x20-25mm and nuts, and slide the assembly on the underside of the profile from the opposite end where you inserted the first idler, with the hook pointing towards the first idler.
 
 ## Idler assembly
 ### Variant with idler pulley
