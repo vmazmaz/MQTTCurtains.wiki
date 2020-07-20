@@ -17,7 +17,7 @@ Fix the belt clamp (part #) using 2 M4x20-25mm and nuts, and slide the assembly 
 ### Variant with idler pulley
 Slide the pulley in the idler bracket (part #), insert an M5x16mm screw and a nut on the underside.
 
-### Variant with the flanged bearings
+### Variant with flanged bearings
 Press the bearings on the bearing bushing (part #) such that the flanges are on the outside edges. Slide the assembly in the idler bracket (part #), insert an M4x16mm screw and a nut on the underside.
 
 ## Motor assembly
