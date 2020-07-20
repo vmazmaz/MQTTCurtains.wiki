@@ -38,7 +38,7 @@ We can now tighten the belt. Insert a t-nut on the top side of the profile, alig
 You can now cut the other end of the belt, making sure to leave 2-3cm of extra length
 
 ## Attaching the belt to the belt clamp for the dual action variant
-Put the two sliders together and align them so that they are centred on the track. Then, insert the belt on the belt clamp.
+Put the two sliders together and align them so that they are centred on the track. Then, insert the belt on the belt clamp. The belt should be firmly attached to the clamp part.
 
 ## Putting on the case
 Make sure you followed the instruction to [assemble the electronics](). Insert the led in the hole on the underside of the lower motor case (part #). Slide your power cord (and eventually the cable to the control switches) through the centre hole and connect it to the terminals of the power supply. Carefully slide the electronics in the case. 
