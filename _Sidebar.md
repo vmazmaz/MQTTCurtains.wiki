@@ -1,4 +1,5 @@
 - [Home]()
+- [Single Action vs Dual Action](https://github.com/vmazmaz/MQTTCurtains/wiki/) 
 - [Bill of Materials]()
 - Assembly
   - [Electronics]()
