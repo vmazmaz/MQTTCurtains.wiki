@@ -30,7 +30,7 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 ## Hardware
 |Part|Description|Quantity|
 |----|-----------|--------|
-|20x20 B-type slot 6 profile|Profile to desired length. _Optional type 3N (one of the sides is closed) for better aesthetics, only for the single action variant_.|windows width + 60cm (30cm on either side)|
+|20x20 B-type slot 6 profile|Profile to desired length. _Optionally type 3N (one of the sides is closed) for better aesthetics, only for the single action variant_.|Window width + 60cm (30cm on either side)|
 |GT2 timing belt|6mm steel-core timing belt|2x the length of your 20x20 profile + 20 cm|
 |Idler pulley|20T no teeth (bore 5mm) or 2xMF137ZZ flanged bearings (allow for a closed idler bracket, more aesthetically pleasing)|1|
 |Timing pulley|20T|1|
