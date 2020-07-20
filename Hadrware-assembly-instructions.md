@@ -1,4 +1,5 @@
 ## Slider assembly
+The first step is to assemble and and position the slider(s) that will move the curtain(s) along the track.
 ### Single action variant
 First, fix the straight slider hook (part #) with the slider (part #) using 2 M4x14mm screws and nuts. With the two holes on the side facing the wall, the hook should point towards where the idler will be. 
 
@@ -33,3 +34,18 @@ Next, insert the motor bracket onto the other side of the profile and leave a 5 
 Now we need to adjust the vertical position of the timing pulley on the shaft of the motor. Insert an hex key though the hole on the back of the motor bracket and slide the pulley up and down such that, when looking to the side of the profile, the belt is perfectly centred.
 
 We can now tighten the belt. Insert a t-nut on the top side of the profile, align it with the hole on the bracket and insert an M4x8mm screw without tightening it. Repeat the same operation for the hole on the underside. Pull on the motor bracket while holding the profile to create some tension and tighten the previously inserted screw on the top and underside to keep the motor bracket in place. This part can be slightly tricky to do alone, an helping hand is recommended.
+
+You can now cut the other end of the belt, making sure to leave 2-3cm of extra length
+
+## Attaching the belt to the belt clamp for the dual action variant
+Put the two sliders together and align them so that they are centred on the track. Then, insert the belt on the belt clamp.
+
+## Putting on the case
+Make sure you followed the instruction to [assemble the electronics](). Insert the led in the hole on the underside of the lower motor case (part #). Slide your power cord (and eventually the cable to the control switches) through the centre hole and connect it to the terminals of the power supply. Carefully slide the electronics in the case. 
+Slide t-nut in the inserts on either side of the motor bracket. Position the top motor case on the motor bracket and slide the lower part of the case up. Insert M4x18mm screws and tighten them.
+
+## Mounting brackets
+### Ceiling brackets
+Simply insert t-nuts on the top side of the profile, place the bracket on top and tighten using M4x8mm screws
+
+### Wall brackets
