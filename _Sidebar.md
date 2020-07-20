@@ -1,9 +1,9 @@
 - [Home]()
-- [Single Action vs Dual Action](https://github.com/vmazmaz/MQTTCurtains/wiki/) 
-- [Bill of Materials]()
+- [Single Action vs Dual Action](https://github.com/vmazmaz/MQTTCurtains/wiki/Variants-:-Single-action-vs-dual-action) 
+- [Bill of Materials](https://github.com/vmazmaz/MQTTCurtains/wiki/Bill-of-Materials)
 - Assembly
-  - [Electronics]()
-  - [Hardware]() 
+  - [Electronics](https://github.com/vmazmaz/MQTTCurtains/wiki/Electronics-assembly-instructions)
+  - [Hardware](https://github.com/vmazmaz/MQTTCurtains/wiki/Hadrware-assembly-instructions) 
 - Setup
-  - [Software]()
-  - [First run & Calibration]()
+  - [Software](https://github.com/vmazmaz/MQTTCurtains/wiki/Software-setup)
+  - [First run & Calibration](https://github.com/vmazmaz/MQTTCurtains/wiki/First-run-&-calibration)
