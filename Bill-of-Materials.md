@@ -30,7 +30,7 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 ## Hardware
 |Part|Description|Quantity|
 |----|-----------|--------|
-|20x20 B-type slot 6 profile|Profile to desired length. _Optional type 3N (one of the sides is closed) for better aesthetics, **only for the single action variant**_.|1|
+|20x20 B-type slot 6 profile|Profile to desired length. _Optional type 3N (one of the sides is closed) for better aesthetics, only for the single action variant_.|windows width + 60cm (30cm on either side)|
 |GT2 timing belt|6mm steel-core timing belt|2x the length of your 20x20 profile + 20 cm|
 |Idler pulley|20T no teeth (bore 5mm) or 2xMF137ZZ flanged bearings (allow for a closed idler bracket, more aesthetically pleasing)|1|
 |Timing pulley|20T|1|
@@ -53,7 +53,7 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 |H1|Upper motor case|1|
 |H2|Lower motor case|1|
 
-All parts were printed in PETG. You could probably get away with PLA (which I used for prototyping and seemed fine) but I would not recommend it.
+All parts have been printed in PETG. You could probably get away with PLA (which I used for prototyping and seemed fine) but I would not recommend it.
 ## Cost
 All parts have been ordered from AliExpress except for the aluminium profile and stepper motors. The curtains themsleves is not included in the overall cost as this motorized curtain track aims at reusing exisitng curtains. In order to get an accurate estimate of the cost, it is important to distinguish parts that depend on the length of the curtain track you need from the ones that don't. Typically, the former category includes the aluminium profile and the timing belt. Shipping costs have been accounted for in the estimates below.
 |Option|Fixed cost|Additional cost per meter|
