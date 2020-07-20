@@ -6,7 +6,7 @@
 **Assembly**
 * [Electronics]()
 * [Hardware]() 
-* [Software]()
 
 **Setup**
+* [Software]()
 * [First run & Calibration]()
