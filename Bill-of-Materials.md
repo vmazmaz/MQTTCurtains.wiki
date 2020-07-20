@@ -21,10 +21,14 @@ The parts required to assemble the are listed below.
 |----|--------|
 |M3x8mm|4|
 |M4x8mm|8|
-|M4x25mm|2|
+|M4x20-25mm|2 (single action) or 4 (dual action)|
+|M4x14mm|2 (single action) or 4 (dual action)|
+|M4x18mm|2|
 |M4x16mm (idler w/ flanged bearing) or M5x18mm (idler w/ pulley)|1|
-|M4 T-nuts|6|
+|M4 T-nuts|8|
 |M4 Nuts (preferably self locking to resist potential vibrations)|4|
+
+As you can see, there are quite some different lengths required for the M4 screws. What I did was to buy a pack of M4x25mm and cut them at the correct length.
 
 Note that I personally used DIN7895 screws as it was the only type available at my hardware store but you should be able to use socket screws as their head is smaller than the DIN7895. 
 ## Hardware
@@ -41,7 +45,7 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 |Part ID|Description|Quantity|
 |----|-----------|--------|
 |A|Motor bracket|1|
-|B|Slider|1(single action) or 2 (dual action)|
+|B|Slider|1 (single action) or 2 (dual action)|
 |B1|Slider hook for single action|1|
 |B2|Slider hook for dual action|2|
 |C|Belt fastener|1|
