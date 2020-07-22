@@ -8,7 +8,7 @@ In this variant, there is only one slider attached to the belt, meaning you can 
 This is the design I went for as it was the only viable option in my case given the geometry of my windows. I have entirely tested this configuration and have it in use in my home.
 
 # Double action system
-These variant uses two sliders and can therefore move curtains on either side of the window toward to center, like this:
+This variant uses two sliders and can therefore move curtains positioned on either side of the window, to to center, like this:
 
 ![Double action mechanism](https://user-images.githubusercontent.com/55983655/87530903-45184f00-c691-11ea-98bd-d9b8f4e83cce.png)
 
