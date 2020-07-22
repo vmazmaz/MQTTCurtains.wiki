@@ -11,9 +11,9 @@ The parts required to assemble the are listed below.
 |PCB breadboard|70x50mm or larger|1|
 |Female PCB headers| 8 pins|4|
 |Electrical wire|Electrical wire with a plug to connect the power supply to a wall socket|1|
-|_(optional)_ Wall switch|A double or triple wall switch for open/close/stop control with a shallow electrical box to mount on the wall|1|
-|_(optional)_ Wire casing|Electrical wire casing to run down the wall (to the switch or to the floor) for a cleaner look, although it should be covered by your curtains anyway|1|
-|_(optional)_ JST connectors|To have a clean connection from the power supply and motor to the PCB| 1 (2 pins), 1 (4pins)|  
+|_(optional)_ RF receiver|Standard 433 MHz receiver module|1|
+|_(optional)_ Wire casing|Electrical wire casing to run down the wall for a cleaner look, although it should be covered by your curtains anyway|1|
+|_(optional)_ JST connectors|For clean connections from the power supply and motor to the PCB| 1 (2 pins), 1 (4pins)|  
 |_(optional)_ Limit stop switch|20x11mm micro switch|1|
 
 ## Screws and nuts
