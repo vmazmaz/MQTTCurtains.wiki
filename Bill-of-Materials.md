@@ -39,7 +39,7 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 |Idler pulley|20T no teeth (bore 5mm) or 2xMF137ZZ flanged bearings (allow for a closed idler bracket, more aesthetically pleasing)|1|
 |Timing pulley|20T|1|
 
-**Note on the track length:** if the required length of you track is longer than 2m and you plan to order it online, it is likely that shipping costs will be through the roof. In that case you should split the track in 2 parts of preferably equal length and join them afterwards. To do so, create a thread in the centre hole of each profile and screw in a threaded rod of sufficient length and make sure the profiles line up correctly. For additional strength you can use a profile connector in the top slot, such as this one. 
+**Note on the track length:** if the required length of your track is longer than 2m and you plan to order it online, it is likely that shipping costs will be through the roof. In that case you should split the track in 2 parts of preferably equal length and join them afterwards. To do so, create a thread in the centre hole of each profile and screw in a threaded rod of sufficient length and make sure the profiles line up correctly. For additional strength you can use a profile connector in the top slot, such as this one. 
 
 ## 3D-printed parts
 |Part ID|Description|Quantity|
