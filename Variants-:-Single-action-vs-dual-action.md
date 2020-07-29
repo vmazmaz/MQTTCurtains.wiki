@@ -3,14 +3,14 @@ This project is declined in 2 variants that only differ by a few small 3D-printe
 # Single action system
 In this variant, there is only one slider attached to the belt, meaning you can only move the curtains from one side to the other, like this:
 
-![Single action mechanism](https://user-images.githubusercontent.com/55983655/87531013-6416e100-c691-11ea-921b-03ea7e1e59ab.png)
+![overview_single_side_w_arrow](https://user-images.githubusercontent.com/55983655/88825031-5b60f780-d1c7-11ea-901a-b373736267be.png)
 
 This is the design I went for as it was the only viable option in my case given the geometry of my windows. I have entirely tested this configuration and have it in use in my home.
 
 # Double action system
 This variant uses two sliders and can therefore move curtains positioned on either side of the window, to to center, like this:
 
-![Double action mechanism](https://user-images.githubusercontent.com/55983655/87530903-45184f00-c691-11ea-98bd-d9b8f4e83cce.png)
+![overview_dual_side_w_arrow](https://user-images.githubusercontent.com/55983655/88825232-a0852980-d1c7-11ea-9578-d44e9120f7f5.png)
 
 Note that this is still using only one motor ! This setup will likely fit most configurations. I have partially tested this variant but have not performed full validation of the system in its entirety. However, the hardware differences with the single action variant are very limited (literally 3 more small 3D-printed parts and 4 screws and nuts) and the code is identical so I assume there should not be too many problems but use it at your own risk !
 
