@@ -21,10 +21,12 @@ Slide the pulley in the idler bracket (part #), insert an M5x16mm screw and a nu
 Press the bearings on the bearing bushing (part #) such that the flanges are on the outside edges. Slide the assembly in the idler bracket (part #), insert an M4x16mm screw and a nut on the underside.
 
 ## Motor assembly
-Fit the timing pulley on the motor shaft. Lightly tighten the screws on the pulley so that it does not slip. The vertical position on the shaft will be adjusted later.
+Fit the timing pulley on the motor shaft. Lightly tighten the screws on the pulley so that it does not slip. The vertical position on the shaft will be adjusted later
+
 ![motor+pulley](https://user-images.githubusercontent.com/55983655/88956279-70a85580-d29d-11ea-9b95-4f999b90f959.gif)
 
 Next, fix the motor to the motor bracket using 4 M3x8mm screws. 
+
 ![motor+bracket](https://user-images.githubusercontent.com/55983655/88956505-be24c280-d29d-11ea-8b46-4562b18b6ab6.gif)
 ## Fitting the belt
 ### Single and dual action variants
