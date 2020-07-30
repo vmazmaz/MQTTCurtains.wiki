@@ -22,20 +22,22 @@ Press the bearings on the bearing bushing (part #) such that the flanges are on 
 
 ## Motor assembly
 Fit the timing pulley on the motor shaft. Lightly tighten the screws on the pulley so that it does not slip. The vertical position on the shaft will be adjusted later
-
-![motor+pulley](https://user-images.githubusercontent.com/55983655/88956279-70a85580-d29d-11ea-9b95-4f999b90f959.gif)
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/55983655/88956279-70a85580-d29d-11ea-9b95-4f999b90f959.gif">
+</p>
 
 Next, fix the motor to the motor bracket using 4 M3x8mm screws. 
-
-![motor+bracket](https://user-images.githubusercontent.com/55983655/88959249-faf2b880-d2a1-11ea-87ff-c74da95a754b.gif)
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/55983655/88959249-faf2b880-d2a1-11ea-87ff-c74da95a754b.gif">
+</p>
 ## Fitting the belt
 ### Single and dual action variants
 Lay the motor bracket, profile and idler on a surface.
 You should only cut the timing belt after it is correctly positioned so you don't end up with a short belt.
 Start by sliding one end of belt in the motor bracket and around the timing pulley. Pull the belt and slide it through the idler bracket. Insert the idler onto the profile, pull the belt and attach it to one end of the belt fastener, and leave around 2-3 cm of length.
-
-![assembly_sliding](https://user-images.githubusercontent.com/55983655/88959627-95eb9280-d2a2-11ea-8d49-bff22ef59cd8.gif)
-
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/55983655/88959627-95eb9280-d2a2-11ea-8d49-bff22ef59cd8.gif">
+</p>
 Next, insert the motor bracket onto the other side of the profile and leave a 5 mm gap between the end of the profile and the timing pulley. Slide the other end of the belt on the other slot on the belt fastener to close the loop.
 Now we need to adjust the vertical position of the timing pulley on the shaft of the motor. Insert an hex key though the hole on the back of the motor bracket and slide the pulley up and down such that, when looking to the side of the profile, the belt is perfectly centred.
 
