@@ -30,6 +30,7 @@ Next, fix the motor to the motor bracket using 4 M3x8mm screws.
 <p align="center">
   <img  src="https://user-images.githubusercontent.com/55983655/88959249-faf2b880-d2a1-11ea-87ff-c74da95a754b.gif">
 </p>
+
 ## Fitting the belt
 ### Single and dual action variants
 Lay the motor bracket, profile and idler on a surface.
@@ -40,7 +41,9 @@ Start by sliding one end of belt in the motor bracket and around the timing pull
 </p>
 Next, insert the motor bracket onto the other side of the profile and leave a 5 mm gap between the end of the profile and the timing pulley. Slide the other end of the belt on the other slot on the belt fastener to close the loop.
 Now we need to adjust the vertical position of the timing pulley on the shaft of the motor. Insert an hex key though the hole on the back of the motor bracket and slide the pulley up and down such that, when looking to the side of the profile, the belt is perfectly centred.
-
+<p align="center">
+  <img  src="https://user-images.githubusercontent.com/55983655/88976447-5467e100-d2bc-11ea-908e-8a3f6fee8f77.gif">
+</p>
 We can now tighten the belt. Insert a t-nut on the top side of the profile, align it with the hole on the bracket and insert an M4x8mm screw without tightening it. Repeat the same operation for the hole on the underside. Pull on the motor bracket while holding the profile to create some tension and tighten the previously inserted screw on the top and underside to keep the motor bracket in place. This part can be slightly tricky to do alone, an helping hand is recommended.
 
 You can now cut the other end of the belt, making sure to leave 2-3cm of extra length
