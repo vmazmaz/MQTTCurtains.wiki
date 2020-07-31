@@ -65,6 +65,10 @@ Now we need to adjust the vertical position of the timing pulley on the shaft of
 </p>
 We can now tighten the belt. Insert a t-nut on the top side of the profile, align it with the hole on the bracket and insert an M4x8mm screw without tightening it. Repeat the same operation for the hole on the underside. Pull on the motor bracket while holding the profile to create some tension and tighten the previously inserted screw on the top and underside to keep the motor bracket in place. This part can be slightly tricky to do alone, an helping hand is recommended.
 
+<p align="center">
+   <img  src="https://user-images.githubusercontent.com/55983655/89057964-c3961180-d35e-11ea-8d84-f47444c79198.gif">
+</p>
+
 You can now cut the other end of the belt, making sure to leave 2-3cm of extra length
 
 ## Attaching the belt to the belt clamp for the dual action variant
