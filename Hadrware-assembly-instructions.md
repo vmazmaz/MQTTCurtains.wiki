@@ -1,6 +1,14 @@
-## Slider assembly
-The first step is to assemble and and position the slider(s) that will move the curtain(s) along the track.
-### Single action variant
+## 1. Slider assembly
+The first step is to assemble and and position the slider(s) that will move the curtain(s) along the
+### Single an dual action variants
+**Parts list**
+- Belt clamp
+- Slider
+- Hook angled (dual action) or straight (single action) 
+- 2 x M4x25mm screws
+- 2 x M4x14mm screws
+- 4 x M4 nuts
+ 
 First, fix the straight slider hook (part #) with the slider (part #) using 2 M4x14mm screws and nuts. With the two holes on the side facing the wall, the hook should point towards where the idler will be. 
 <p align="center">
   <img  src="https://user-images.githubusercontent.com/55983655/88982163-da3d5980-d2c7-11ea-92d0-b80cb8722d8f.gif">
@@ -8,9 +16,15 @@ First, fix the straight slider hook (part #) with the slider (part #) using 2 M4
 Fix the belt fastener (part #) using 2 M4x20-25mm and nuts, and slide the assembly on the underside of the profile, with the hook pointing towards where the idler will be.
 
 ### Double action variant
-First, fix the first angled slider hook (part #) with the slider (part #) using 2 M4x14mm screws and nuts. With the two holes on the side facing the wall, the hook should point towards the center of the track.
+The double action variant needs a second slider to move the other curtain. 
 
-Fix the belt fastener (part #) using 2 M4x20-25mm and nuts, and slide the assembly on the underside of the profile, with the hook pointing towards where the idler will be.
+**Parts list**
+- Slider
+- Angled hook
+- 2 x M4x14mm screws
+- 2 x M4 nuts
+
+Attach the angled hook to the slider using 2 screws and nuts.
 <p align="center">
   <img  src="https://user-images.githubusercontent.com/55983655/89026573-3c7a7680-d329-11ea-9512-b019d80e3085.gif">
 </p>
