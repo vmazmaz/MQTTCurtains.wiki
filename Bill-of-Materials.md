@@ -42,6 +42,7 @@ Note that I personally used DIN7895 screws as it was the only type available at 
 **Note on the track length:** if the required length of your track is longer than 2m and you plan to order it online, it is likely that shipping costs will be through the roof. In that case you should split the track in 2 parts of preferably equal length and join them afterwards. To do so, create a thread in the centre hole of each profile and screw in a threaded rod of sufficient length and make sure the profiles line up correctly. For additional strength you can use a profile connector in the top slot, such as this one. 
 
 ## 3D-printed parts
+[I have yet to put the files on Thingiverse]
 |Part ID|Description|Quantity|
 |----|-----------|--------|
 |A|Motor bracket|1|
